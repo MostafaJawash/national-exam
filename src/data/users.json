@@ -1,0 +1,22 @@
+[
+ {
+  "username": "student1",
+  "password": "Temp1234",
+  "firstLogin": true,
+  "nameAr": "طالب تجريبي",
+  "nameEn": "Test Student One",
+  "studentId": "900001",
+  "group": "Student",
+  "city": "Damascus / Damascus"
+ },
+ {
+  "username": "student2",
+  "password": "Temp5678",
+  "firstLogin": true,
+  "nameAr": "طالبة تجريبية",
+  "nameEn": "Test Student Two",
+  "studentId": "900002",
+  "group": "Student",
+  "city": "Hama / Hama"
+ }
+]
